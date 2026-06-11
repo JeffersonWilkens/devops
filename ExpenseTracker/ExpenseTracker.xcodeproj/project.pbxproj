@@ -1,0 +1,567 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA300001 /* ExpenseTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200001 /* ExpenseTrackerApp.swift */; };
+		AA300002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200002 /* ContentView.swift */; };
+		AA300003 /* ExpenseCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200003 /* ExpenseCategory.swift */; };
+		AA300004 /* Expense+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200004 /* Expense+Extensions.swift */; };
+		AA300005 /* ExpenseTracker.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = AA200005 /* ExpenseTracker.xcdatamodeld */; };
+		AA300006 /* ExpenseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200006 /* ExpenseViewModel.swift */; };
+		AA300007 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200007 /* DashboardViewModel.swift */; };
+		AA300008 /* HistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200008 /* HistoryViewModel.swift */; };
+		AA300009 /* BudgetViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200009 /* BudgetViewModel.swift */; };
+		AA300010 /* OneDriveViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200010 /* OneDriveViewModel.swift */; };
+		AA300011 /* SyncStatusIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200011 /* SyncStatusIndicator.swift */; };
+		AA300012 /* ExpenseRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200012 /* ExpenseRowView.swift */; };
+		AA300013 /* CurrencyTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200013 /* CurrencyTextField.swift */; };
+		AA300014 /* AddExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200014 /* AddExpenseView.swift */; };
+		AA300015 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200015 /* HomeView.swift */; };
+		AA300016 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200016 /* HistoryView.swift */; };
+		AA300017 /* BudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200017 /* BudgetView.swift */; };
+		AA300018 /* OneDriveSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200018 /* OneDriveSetupView.swift */; };
+		AA300019 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200019 /* SettingsView.swift */; };
+		AA300020 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200020 /* CoreDataManager.swift */; };
+		AA300021 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200021 /* KeychainService.swift */; };
+		AA300022 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200022 /* NetworkMonitor.swift */; };
+		AA300023 /* MSALService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200023 /* MSALService.swift */; };
+		AA300024 /* GraphAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200024 /* GraphAPIService.swift */; };
+		AA300025 /* SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200025 /* SyncService.swift */; };
+		AA300026 /* CurrencyFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200026 /* CurrencyFormatter.swift */; };
+		AA300027 /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200027 /* DateExtensions.swift */; };
+		AA300028 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA200030 /* Assets.xcassets */; };
+		AA300029 /* MSAL in Frameworks */ = {isa = PBXBuildFile; productRef = AA500001 /* MSAL */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA200001 /* ExpenseTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseTrackerApp.swift; sourceTree = "<group>"; };
+		AA200002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA200003 /* ExpenseCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseCategory.swift; sourceTree = "<group>"; };
+		AA200004 /* Expense+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Expense+Extensions.swift"; sourceTree = "<group>"; };
+		AA200005 /* ExpenseTracker.xcdatamodeld */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodeld; path = ExpenseTracker.xcdatamodeld; sourceTree = "<group>"; };
+		AA200006 /* ExpenseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseViewModel.swift; sourceTree = "<group>"; };
+		AA200007 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		AA200008 /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		AA200009 /* BudgetViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetViewModel.swift; sourceTree = "<group>"; };
+		AA200010 /* OneDriveViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneDriveViewModel.swift; sourceTree = "<group>"; };
+		AA200011 /* SyncStatusIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncStatusIndicator.swift; sourceTree = "<group>"; };
+		AA200012 /* ExpenseRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseRowView.swift; sourceTree = "<group>"; };
+		AA200013 /* CurrencyTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyTextField.swift; sourceTree = "<group>"; };
+		AA200014 /* AddExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddExpenseView.swift; sourceTree = "<group>"; };
+		AA200015 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AA200016 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		AA200017 /* BudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetView.swift; sourceTree = "<group>"; };
+		AA200018 /* OneDriveSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneDriveSetupView.swift; sourceTree = "<group>"; };
+		AA200019 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA200020 /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		AA200021 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		AA200022 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		AA200023 /* MSALService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MSALService.swift; sourceTree = "<group>"; };
+		AA200024 /* GraphAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphAPIService.swift; sourceTree = "<group>"; };
+		AA200025 /* SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncService.swift; sourceTree = "<group>"; };
+		AA200026 /* CurrencyFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyFormatter.swift; sourceTree = "<group>"; };
+		AA200027 /* DateExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateExtensions.swift; sourceTree = "<group>"; };
+		AA200028 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA200029 /* ExpenseTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExpenseTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA200030 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA000011 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA300029 /* MSAL in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA100001 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				AA100003 /* ExpenseTracker */,
+				AA100002 /* Products */,
+				AA100017 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		AA100002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA200029 /* ExpenseTracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA100003 /* ExpenseTracker */ = {
+			isa = PBXGroup;
+			children = (
+				AA100004 /* App */,
+				AA100005 /* Models */,
+				AA100006 /* ViewModels */,
+				AA100007 /* Views */,
+				AA100014 /* Services */,
+				AA100015 /* Utilities */,
+				AA100016 /* Resources */,
+			);
+			path = ExpenseTracker;
+			sourceTree = "<group>";
+		};
+		AA100004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AA200001 /* ExpenseTrackerApp.swift */,
+				AA200002 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AA100005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA200003 /* ExpenseCategory.swift */,
+				AA200004 /* Expense+Extensions.swift */,
+				AA200005 /* ExpenseTracker.xcdatamodeld */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA100006 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AA200006 /* ExpenseViewModel.swift */,
+				AA200007 /* DashboardViewModel.swift */,
+				AA200008 /* HistoryViewModel.swift */,
+				AA200009 /* BudgetViewModel.swift */,
+				AA200010 /* OneDriveViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AA100007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA100008 /* Components */,
+				AA100009 /* AddExpense */,
+				AA100010 /* Home */,
+				AA100011 /* History */,
+				AA100012 /* Budget */,
+				AA100013 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA100008 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AA200011 /* SyncStatusIndicator.swift */,
+				AA200012 /* ExpenseRowView.swift */,
+				AA200013 /* CurrencyTextField.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AA100009 /* AddExpense */ = {
+			isa = PBXGroup;
+			children = (
+				AA200014 /* AddExpenseView.swift */,
+			);
+			path = AddExpense;
+			sourceTree = "<group>";
+		};
+		AA100010 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				AA200015 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		AA100011 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				AA200016 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		AA100012 /* Budget */ = {
+			isa = PBXGroup;
+			children = (
+				AA200017 /* BudgetView.swift */,
+			);
+			path = Budget;
+			sourceTree = "<group>";
+		};
+		AA100013 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AA200018 /* OneDriveSetupView.swift */,
+				AA200019 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AA100014 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA200020 /* CoreDataManager.swift */,
+				AA200021 /* KeychainService.swift */,
+				AA200022 /* NetworkMonitor.swift */,
+				AA200023 /* MSALService.swift */,
+				AA200024 /* GraphAPIService.swift */,
+				AA200025 /* SyncService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA100015 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				AA200026 /* CurrencyFormatter.swift */,
+				AA200027 /* DateExtensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		AA100016 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA200028 /* Info.plist */,
+				AA200030 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AA100017 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA000005 /* ExpenseTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000006 /* Build configuration list for PBXNativeTarget "ExpenseTracker" */;
+			buildPhases = (
+				AA000009 /* Sources */,
+				AA000010 /* Resources */,
+				AA000011 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ExpenseTracker;
+			packageProductDependencies = (
+				AA500001 /* MSAL */,
+			);
+			productName = ExpenseTracker;
+			productReference = AA200029 /* ExpenseTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA000005 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AA000002 /* Build configuration list for PBXProject "ExpenseTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA100001;
+			packageReferences = (
+				AA400001 /* XCRemoteSwiftPackageReference "microsoft-authentication-library-for-objc" */,
+			);
+			productRefGroup = AA100002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA000005 /* ExpenseTracker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000010 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA300028 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA000009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA300001 /* ExpenseTrackerApp.swift in Sources */,
+				AA300002 /* ContentView.swift in Sources */,
+				AA300003 /* ExpenseCategory.swift in Sources */,
+				AA300004 /* Expense+Extensions.swift in Sources */,
+				AA300005 /* ExpenseTracker.xcdatamodeld in Sources */,
+				AA300006 /* ExpenseViewModel.swift in Sources */,
+				AA300007 /* DashboardViewModel.swift in Sources */,
+				AA300008 /* HistoryViewModel.swift in Sources */,
+				AA300009 /* BudgetViewModel.swift in Sources */,
+				AA300010 /* OneDriveViewModel.swift in Sources */,
+				AA300011 /* SyncStatusIndicator.swift in Sources */,
+				AA300012 /* ExpenseRowView.swift in Sources */,
+				AA300013 /* CurrencyTextField.swift in Sources */,
+				AA300014 /* AddExpenseView.swift in Sources */,
+				AA300015 /* HomeView.swift in Sources */,
+				AA300016 /* HistoryView.swift in Sources */,
+				AA300017 /* BudgetView.swift in Sources */,
+				AA300018 /* OneDriveSetupView.swift in Sources */,
+				AA300019 /* SettingsView.swift in Sources */,
+				AA300020 /* CoreDataManager.swift in Sources */,
+				AA300021 /* KeychainService.swift in Sources */,
+				AA300022 /* NetworkMonitor.swift in Sources */,
+				AA300023 /* MSALService.swift in Sources */,
+				AA300024 /* GraphAPIService.swift in Sources */,
+				AA300025 /* SyncService.swift in Sources */,
+				AA300026 /* CurrencyFormatter.swift in Sources */,
+				AA300027 /* DateExtensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_EXCEPTION = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_EXCEPTION = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ExpenseTracker/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.expensetracker.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ExpenseTracker/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.expensetracker.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA000002 /* Build configuration list for PBXProject "ExpenseTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000003 /* Debug */,
+				AA000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000006 /* Build configuration list for PBXNativeTarget "ExpenseTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000007 /* Debug */,
+				AA000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA400001 /* XCRemoteSwiftPackageReference "microsoft-authentication-library-for-objc" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AzureAD/microsoft-authentication-library-for-objc";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.23;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA500001 /* MSAL */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA400001 /* XCRemoteSwiftPackageReference "microsoft-authentication-library-for-objc" */;
+			productName = MSAL;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = AA000001 /* Project object */;
+}
