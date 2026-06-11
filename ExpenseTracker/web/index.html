@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Despesas">
+  <meta name="theme-color" content="#2563EB">
+  <title>Despesas — Controle Financeiro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── App Shell ─────────────────────────────────────────── -->
+  <div id="app">
+
+    <header id="app-header">
+      <span style="width:36px"></span>
+      <h1 id="page-title">Início</h1>
+      <div id="sync-badge" class="sync-badge sync-idle">
+        <div class="sync-dot"></div>
+      </div>
+    </header>
+
+    <main id="main-content"></main>
+
+    <nav id="bottom-nav">
+      <button class="nav-btn active" data-view="home">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-lbl">Início</span>
+      </button>
+      <button class="nav-btn" data-view="history">
+        <span class="nav-icon">📋</span>
+        <span class="nav-lbl">Histórico</span>
+      </button>
+
+      <!-- FAB -->
+      <button class="nav-btn" id="fab-btn" aria-label="Nova despesa">
+        <div class="nav-fab-circle">+</div>
+        <span class="nav-lbl">Novo</span>
+      </button>
+
+      <button class="nav-btn" data-view="budget">
+        <span class="nav-icon">📊</span>
+        <span class="nav-lbl">Orçamento</span>
+      </button>
+      <button class="nav-btn" data-view="settings">
+        <span class="nav-icon">⚙️</span>
+        <span class="nav-lbl">Config.</span>
+      </button>
+    </nav>
+
+  </div><!-- /#app -->
+
+
+  <!-- ── Add Expense Modal ──────────────────────────────────── -->
+  <div id="add-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-sheet">
+      <div class="drag-handle"></div>
+      <div class="modal-header">
+        <h2 id="modal-title">Nova Despesa</h2>
+        <button class="modal-close" id="modal-close-btn" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body">
+
+        <div class="form-group">
+          <label class="form-label" for="expense-amount">Valor</label>
+          <div class="amount-wrap">
+            <span class="currency-sym">R$</span>
+            <input type="number" id="expense-amount" class="amount-inp"
+                   placeholder="0,00" step="0.01" min="0.01"
+                   inputmode="decimal" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Categoria</label>
+          <div class="cat-grid" id="category-picker"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="expense-desc">Descrição (opcional)</label>
+          <input type="text" id="expense-desc" class="text-inp"
+                 placeholder="Ex: Almoço no restaurante" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="expense-date">Data</label>
+          <input type="date" id="expense-date" class="text-inp">
+        </div>
+
+        <div id="expense-error" class="error-msg hidden"></div>
+
+        <button class="btn" id="save-expense-btn" style="margin-bottom:8px">
+          Salvar Despesa
+        </button>
+
+      </div><!-- /.modal-body -->
+    </div><!-- /.modal-sheet -->
+  </div><!-- /#add-modal -->
+
+
+  <!-- ── Toast ─────────────────────────────────────────────── -->
+  <div id="toast" class="toast hidden" role="alert" aria-live="polite"></div>
+
+
+  <!-- ── Scripts ───────────────────────────────────────────── -->
+  <!--
+    MSAL (Microsoft Authentication): loaded from CDN.
+    Only needed if you configure OneDrive sync.
+    Safe to leave — it's loaded async so it won't block the app.
+  -->
+  <script src="https://alcdn.msauth.net/browser/2.38.3/js/msal-browser.min.js"
+          crossorigin="anonymous" async defer></script>
+
+  <script src="db.js"></script>
+  <script src="sync.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
